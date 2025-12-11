@@ -1,0 +1,14 @@
+D:\Study\University\PT\lab4_PT\threads\threads\bin\Debug\net7.0\threads.exe
+D:\Study\University\PT\lab4_PT\threads\threads\bin\Debug\net7.0\threads.deps.json
+D:\Study\University\PT\lab4_PT\threads\threads\bin\Debug\net7.0\threads.runtimeconfig.json
+D:\Study\University\PT\lab4_PT\threads\threads\bin\Debug\net7.0\threads.dll
+D:\Study\University\PT\lab4_PT\threads\threads\bin\Debug\net7.0\threads.pdb
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\threads.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\threads.AssemblyInfoInputs.cache
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\threads.AssemblyInfo.cs
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\threads.csproj.CoreCompileInputs.cache
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\threads.dll
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\refint\threads.dll
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\threads.pdb
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\threads.genruntimeconfig.cache
+D:\Study\University\PT\lab4_PT\threads\threads\obj\Debug\net7.0\ref\threads.dll
